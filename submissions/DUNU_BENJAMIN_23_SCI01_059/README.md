@@ -2,7 +2,7 @@
 
 A full-stack school fees management application built for **CSC 407: Building Web Applications — Web Application Security, Testing, Deployment and Review**. The project is presented as a fictional university, Kingsgate University, and demonstrates student fee payments alongside administrative payment and fee management.
 
-**Live demo:** [School Fees Payment System](https://kingsgate-beta.vercel.app/)
+**Live demo:** https://kingsgatefees.vercel.app/
 
 ## Student Information
 
